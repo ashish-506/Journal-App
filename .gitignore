@@ -35,3 +35,7 @@ build/
 application.properties
 *.yml
 *.log
+.idea/
+.env
+logs/
+.DS_Store
