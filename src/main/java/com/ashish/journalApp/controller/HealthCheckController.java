@@ -22,7 +22,7 @@ public class HealthCheckController {
     private final MongoTemplate mongoTemplate;
 
     @GetMapping("/health-check")
-    public ResponseEntity<?> healthCheck() {
+    public ResponseEntity<Map<String, Object>> healthCheck() {
         Map<String, Object> response = new LinkedHashMap<>();
         try {
             mongoTemplate.executeCommand("{ ping: 1 }");
